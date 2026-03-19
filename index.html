@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Selamat Idul Fitri</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+    body{
+      min-height:100vh;display:flex;justify-content:center;align-items:center;
+      background:linear-gradient(135deg,#0f3d3e,#2e7d6b);color:#fff;overflow:hidden;
+    }
+
+    .card{
+      width:90%;max-width:720px;padding:40px;border-radius:24px;text-align:center;
+      background:rgba(255,255,255,.1);backdrop-filter:blur(10px);
+    }
+
+    h2{color:#ffe082;margin-bottom:10px}
+    p{margin:12px 0;line-height:1.8}
+
+    .thr{margin-top:18px;padding:16px;border-radius:14px;background:rgba(255,255,255,.15);border:1px dashed rgba(255,255,255,.5)}
+
+    .btn{margin-top:10px;padding:12px 20px;border:none;border-radius:10px;background:#ffd700;color:#000;font-weight:700;cursor:pointer}
+
+  </style>
+</head>
+<body>
+
+<div class="card">
+  <h1>🌙 Selamat Hari Raya</h1>
+  <h2>Idul Fitri 1446 H</h2>
+
+  <p>
+    Taqabbalallahu minna wa minkum.<br>
+    Mohon Maaf Lahir dan Batin 🙏
+  </p>
+
+  <div class="thr">
+    <h3>💰 Kartu THR</h3>
+    <p><b>Nominal:</b> <span id="nominal">???</span></p>
+    <button class="btn" onclick="ambilTHR()">Ambil THR 🎁</button>
+
+    <p style="margin-top:15px; font-size:14px; opacity:0.9;">
+      ⚠️ Note: THR hanya bisa diambil dengan cara datang langsung ya 😄<br>
+      Dan... jangan berharap banyak ..... sertaa harus waktu lebaran aja 😆<br>
+     💸
+    </p>
+  </div>
+
+  <p style="margin-top:15px;">— Akmal</p>
+</div>
+
+<script>
+const sound = new Audio("https://actions.google.com/sounds/v1/cartoon/clang_and_wobble.ogg");
+
+function ambilTHR(){
+  const list=["Rp 1.000","Rp 2.000","Rp 5.000"];
+  const val=list[Math.floor(Math.random()*list.length)];
+
+  document.getElementById('nominal').innerText=val;
+
+  sound.play(); // 🔥 INI YANG BUAT SUARA
+
+  alert("😆 Selamat! Kamu dapat THR " + val);
+}
+</script>
+
+</script>
+
+</body>
+</html>
